@@ -1,0 +1,39 @@
+{
+ "built": "2027-01-02T16:57:48Z",
+ "companiesOk": 4865,
+ "companiesError": 2904,
+ "tickers": 9390,
+ "shards": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "J",
+  "K",
+  "L",
+  "M",
+  "N",
+  "O",
+  "P",
+  "Q",
+  "R",
+  "S",
+  "T",
+  "U",
+  "V",
+  "W",
+  "X",
+  "Y",
+  "Z"
+ ],
+ "source": {
+  "tickers": "Thu, 31 Dec 2026 21:47:57 GMT",
+  "submissions": "Sat, 02 Jan 2027 05:16:57 GMT",
+  "companyfacts": "Sat, 02 Jan 2027 05:10:24 GMT"
+ }
+}
